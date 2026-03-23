@@ -1,0 +1,6 @@
+@SystemuserWizard.Server_HostAddress = http://localhost:5200
+
+GET {{SystemuserWizard.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

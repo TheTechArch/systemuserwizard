@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="systemuserwizard.client/systemuserwizard.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="SystemuserWizard.Server/SystemuserWizard.Server.csproj" />
+</Solution>
