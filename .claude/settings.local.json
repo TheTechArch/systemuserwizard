@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm view:*)",
+      "Bash(npm search:*)",
+      "Bash(npm pack:*)",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npx vite:*)",
+      "WebSearch",
+      "WebFetch(domain:docs.altinn.studio)"
+    ]
+  }
+}
